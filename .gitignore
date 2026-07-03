@@ -1,0 +1,43 @@
+# 敏感配置（只提交 .env.example）
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Node
+node_modules/
+dist/
+.vite/
+*.log
+npm-debug.log*
+
+# 本地数据库（含用户反馈等运行时数据）
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Electron
+out/
+release/
+
+# 临时 / 诊断
+diag_*.py
+*.tmp

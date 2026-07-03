@@ -1,0 +1,22 @@
+@import "highlight.js/styles/github.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: -apple-system, "Microsoft YaHei", sans-serif;
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+.md-preview { line-height: 1.7; font-size: 14px; }
+.md-preview h1 { font-size: 1.5em; font-weight: 700; margin: 0.8em 0 0.4em; }
+.md-preview h2 { font-size: 1.25em; font-weight: 700; margin: 0.8em 0 0.4em; }
+.md-preview h3 { font-size: 1.1em; font-weight: 700; margin: 0.6em 0 0.3em; }
+.md-preview p { margin: 0.5em 0; }
+.md-preview ul, .md-preview ol { padding-left: 1.4em; margin: 0.5em 0; }
+.md-preview pre { background: #0f172a; color: #e2e8f0; padding: 1em; border-radius: 8px; overflow-x: auto; font-size: 13px; }
+.md-preview code:not(pre code) { background: #e0f2fe; color: #0369a1; padding: 0.1em 0.35em; border-radius: 4px; }
+.md-preview a { color: #2563eb; }

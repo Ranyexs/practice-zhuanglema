@@ -1,0 +1,91 @@
+@import "highlight.js/styles/github-dark.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: radial-gradient(1200px 600px at 10% -10%, #1e293b 0%, #0f172a 55%, #020617 100%);
+  color: #e2e8f0;
+  overflow: hidden;
+}
+
+/* 自定义滚动条 */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.55);
+}
+
+/* Markdown 排版 */
+.md-body {
+  line-height: 1.75;
+  font-size: 15px;
+}
+.md-body h1,
+.md-body h2,
+.md-body h3 {
+  font-weight: 700;
+  margin: 1.2em 0 0.6em;
+  color: #f8fafc;
+}
+.md-body h1 { font-size: 1.6em; }
+.md-body h2 { font-size: 1.3em; border-bottom: 1px solid rgba(148,163,184,0.2); padding-bottom: 0.3em; }
+.md-body h3 { font-size: 1.1em; }
+.md-body p { margin: 0.7em 0; }
+.md-body ul,
+.md-body ol { margin: 0.6em 0; padding-left: 1.5em; }
+.md-body li { margin: 0.3em 0; }
+.md-body a { color: #38bdf8; text-decoration: underline; }
+.md-body code:not(pre code) {
+  background: rgba(56, 189, 248, 0.15);
+  color: #7dd3fc;
+  padding: 0.15em 0.4em;
+  border-radius: 6px;
+  font-size: 0.9em;
+}
+.md-body pre {
+  margin: 0;
+  padding: 1em 1.1em;
+  overflow-x: auto;
+  background: #0b1120 !important;
+  font-size: 13.5px;
+  line-height: 1.6;
+}
+.md-body pre code {
+  background: transparent !important;
+  padding: 0 !important;
+}
+.md-body blockquote {
+  border-left: 3px solid #f59e0b;
+  padding-left: 1em;
+  color: #cbd5e1;
+  margin: 0.8em 0;
+}
+.md-body table {
+  border-collapse: collapse;
+  margin: 0.8em 0;
+  width: 100%;
+}
+.md-body th,
+.md-body td {
+  border: 1px solid rgba(148,163,184,0.25);
+  padding: 0.5em 0.8em;
+}
